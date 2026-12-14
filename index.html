@@ -23,6 +23,8 @@
       { subject: "History", task: "Read chapter 3", deadline: "2026-12-16" }
     ];
 
+    homework.sort((a, b) => a.deadline.localeCompare(b.deadline));
+
     // Show each homework item on the page
     const list = document.getElementById("homework-list");
     for (const item of homework) {

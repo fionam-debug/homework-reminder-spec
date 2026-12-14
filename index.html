@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Homework Reminder</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 600px; margin: 2rem auto; padding: 0 1rem; }
+    li { padding: 0.75rem; margin-bottom: 0.5rem; background: #f2f2f2; border-radius: 6px; list-style: none; }
+  </style>
+</head>
+<body>
+  <h1>Homework Reminder</h1>
+  <p>All homework for our class, in one list.</p>
+  <ul id="homework-list"></ul>
+
+  <script>
+    // The teacher adds homework here: subject, task, deadline (year-month-day)
+    const homework = [
+      { subject: "Maths", task: "Exercises 1 to 10, page 42", deadline: "2026-12-15" },
+      { subject: "English", task: "Write 100 words about your family", deadline: "2026-12-17" },
+      { subject: "Science", task: "Draw the water cycle", deadline: "2026-12-19" }
+    ];
+
+    // Show each homework item on the page
+    const list = document.getElementById("homework-list");
+    for (const item of homework) {
+      const li = document.createElement("li");
+      li.textContent = item.deadline + " – " + item.subject + ": " + item.task;
+      list.appendChild(li);
+    }
+  </script>
+</body>
+</html>

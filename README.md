@@ -35,3 +35,6 @@ Secondary school students in one class, and their teacher.
 ### Version 1.0
 - Shows all homework in one list, earliest deadline first.
 - Live at https://fionam-debug.github.io/homework-reminder-spec/
+
+### Version 1.1
+- Fixed: the list now always shows the earliest deadline first, even when new homework is added at the end (closes #1).

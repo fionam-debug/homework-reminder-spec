@@ -29,3 +29,9 @@ Secondary school students in one class, and their teacher.
 ## How we will know it works
 - Fewer missed deadlines after four weeks.
 - Most students open the list at least twice a week.
+
+## Release notes
+
+### Version 1.0
+- Shows all homework in one list, earliest deadline first.
+- Live at https://fionam-debug.github.io/homework-reminder-spec/
